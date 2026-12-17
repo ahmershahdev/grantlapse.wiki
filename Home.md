@@ -3,7 +3,7 @@
 <p align="center">Temporary database access with a defined end time.</p>
 
 [Website](https://grantlapse.ahmershah.dev) · [Source code](https://github.com/ahmershahdev/grantlapse) ·
-[Artifact Hub](https://artifacthub.io/packages/helm/grantlapse/grantlapse) · [v0.1.0 preview](https://github.com/ahmershahdev/grantlapse/releases/tag/v0.1.0)
+[Helm on Artifact Hub](https://artifacthub.io/packages/helm/grantlapse/grantlapse) ? [OLM on Artifact Hub](https://artifacthub.io/packages/olm/grantlapse-olm/grantlapse) · [v0.1.0 preview](https://github.com/ahmershahdev/grantlapse/releases/tag/v0.1.0)
 
 GrantLapse is a namespaced Kubernetes operator for just-in-time database access. It gives each approved
 request a distinct database login, tracks its state, and automatically removes access when the grant expires

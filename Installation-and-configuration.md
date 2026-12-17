@@ -29,7 +29,7 @@ signature verification, and the offline installation procedure.
 
 ## Install the OLM operator
 
-The [signed OLM bundle](https://github.com/ahmershahdev/grantlapse/blob/main/olm/README.md)
+The [verified Artifact Hub OLM package](https://artifacthub.io/packages/olm/grantlapse-olm/grantlapse) and [signed OLM bundle](https://github.com/ahmershahdev/grantlapse/blob/main/olm/README.md)
 supports own-namespace installation with the Operator Lifecycle Manager. It uses
 the same fail-closed admission webhook and scoped permissions as the Helm deployment.
 
