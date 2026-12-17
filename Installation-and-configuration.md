@@ -10,16 +10,16 @@
 ## Install the signed OCI chart
 
 The [Artifact Hub package](https://artifacthub.io/packages/helm/grantlapse/grantlapse) is signed and published by a verified maintainer.
-Chart version 1.0.0 installs the stable application.
+Chart version 1.0.1 installs the stable application.
 
 ```bash
 helm upgrade --install grantlapse oci://ghcr.io/ahmershahdev/charts/grantlapse \
-  --version 1.0.0 \
+  --version 1.0.1 \
   --namespace grantlapse --create-namespace --wait --timeout 15m
 ```
 
 Verify the deployments with `kubectl -n grantlapse get deployments,pods`. The published chart pins the signed
-public image digests. The [release](https://github.com/ahmershahdev/grantlapse/releases/tag/v1.0.0) also
+public image digests. The [release](https://github.com/ahmershahdev/grantlapse/releases/tag/v1.0.1) also
 contains offline image archives and signed checksums. For an air-gapped installation, use the documented image
 overrides and load the appropriate platform archives into the cluster.
 
