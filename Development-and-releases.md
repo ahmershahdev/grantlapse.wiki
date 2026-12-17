@@ -53,7 +53,7 @@ The publishing workflow on main builds operator and dashboard images for Linux A
 SPDX SBOMs and SLSA build provenance, verifies keyless Sigstore signatures, pins image digests in the Helm
 chart, and publishes signed SHA-256 checksums and offline image archives.
 
-For a new release, update the chart version and image tags, merge through a pull request, verify CI, and have
+For a new application release, update the chart version, appVersion and image tags, merge through a pull request, verify CI, and have
 an administrator create the protected version tag at that main commit. Dispatch the [Publish release
 workflow](https://github.com/ahmershahdev/grantlapse/actions/workflows/publish.yml) from main. The workflow
 checks the tag and refuses an existing release.
@@ -63,10 +63,15 @@ checks the tag and refuses an existing release.
 [View releases](https://github.com/ahmershahdev/grantlapse/releases) and the [project
 roadmap](https://github.com/ahmershahdev/grantlapse/blob/main/docs/roadmap.md).
 
-The public Helm preview provides a strong basis for listing on [Artifact Hub](https://artifacthub.io/), where
-Kubernetes users discover installable packages. A versioned Helm repository index or OCI chart repository and
-publisher registration are required. The project will retain its preview status until the remaining OLM,
-engine permission documentation, combined three-engine demo and v1.0 items are complete.
+The published OCI chart (0.1.1, application v0.1.0) includes the license, changelog, screenshots, and installation
+instructions. The [Publish Helm chart workflow](https://github.com/ahmershahdev/grantlapse/actions/workflows/publish-helm.yml)
+verifies the application images, signs the OCI chart and verifies its signature before promoting the version tag.
+See the [chart reference](https://github.com/ahmershahdev/grantlapse/blob/main/charts/grantlapse/README.md)
+for the install command and Cosign verification. Chart-only updates increment the chart version and preserve
+the verified application version and image digests.
+
+Artifact Hub publisher registration, OLM, engine permission documentation, the combined three-engine demo,
+and the v1.0 release remain on the roadmap.
 
 Use the [contribution rules](https://github.com/ahmershahdev/grantlapse/blob/main/CONTRIBUTING.md) for pull
 requests. The code is licensed under

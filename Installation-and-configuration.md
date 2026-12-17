@@ -7,11 +7,13 @@
 - A Kubernetes Secret containing the database admin credential in the release namespace.
 - An OpenID Connect provider configured for Kubernetes authentication when using the dashboard.
 
-## Install the published chart
+## Install the signed OCI chart
+
+Chart version 0.1.1 installs the v0.1.0 preview application.
 
 ```bash
-helm upgrade --install grantlapse \
-  https://github.com/ahmershahdev/grantlapse/releases/download/v0.1.0/grantlapse-0.1.0.tgz \
+helm upgrade --install grantlapse oci://ghcr.io/ahmershahdev/charts/grantlapse \
+  --version 0.1.1 \
   --namespace grantlapse --create-namespace --wait --timeout 15m
 ```
 
