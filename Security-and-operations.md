@@ -57,3 +57,10 @@ before deleting the namespace; the CRDs are retained for other releases.
 Review the source [security model](https://github.com/ahmershahdev/grantlapse/blob/main/docs/threat-model.md)
 for individual threats and executable tests. Report security issues through
 [SECURITY.md](https://github.com/ahmershahdev/grantlapse/blob/main/SECURITY.md).
+
+
+## Database administrator privileges
+
+Use the [engine-specific minimum permissions guide](https://github.com/ahmershahdev/grantlapse/blob/main/docs/database-permissions.md)
+to configure the dedicated accounts. The contract tests verify grant provisioning,
+restricted SQL operations, session termination and repeated removal under these permissions.

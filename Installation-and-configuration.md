@@ -27,6 +27,15 @@ See the [Helm chart
 reference](https://github.com/ahmershahdev/grantlapse/blob/main/charts/grantlapse/README.md) for values,
 signature verification, and the offline installation procedure.
 
+## Install the OLM operator
+
+The [signed OLM bundle](https://github.com/ahmershahdev/grantlapse/blob/main/olm/README.md)
+supports own-namespace installation with the Operator Lifecycle Manager. It uses
+the same fail-closed admission webhook and scoped permissions as the Helm deployment.
+
+For database setup, follow the [minimum administrator permissions](https://github.com/ahmershahdev/grantlapse/blob/main/docs/database-permissions.md)
+for PostgreSQL, MySQL and SQL Server.
+
 ## Configure the dashboard
 
 Register a public OAuth authorization-code client with PKCE, and configure the Kubernetes API server to

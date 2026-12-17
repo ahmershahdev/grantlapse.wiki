@@ -78,3 +78,12 @@ and the v1.0 release remain on the roadmap.
 Use the [contribution rules](https://github.com/ahmershahdev/grantlapse/blob/main/CONTRIBUTING.md) for pull
 requests. The code is licensed under
 [Apache-2.0](https://github.com/ahmershahdev/grantlapse/blob/main/LICENSE).
+
+
+## Combined three-engine demo
+
+The [kind demo](https://github.com/ahmershahdev/grantlapse/blob/main/docs/demo.md) runs all three database
+engines over TLS and exercises five independent Docker clients. It verifies
+request retries, concurrent approvals, credential isolation, read-only SQL,
+early revocation, expiry, emergency access, denial, audit export and 100
+concurrent reads. GitHub Actions runs the same scenario.
