@@ -63,7 +63,7 @@ checks the tag and refuses an existing release.
 [View releases](https://github.com/ahmershahdev/grantlapse/releases) and the [project
 roadmap](https://github.com/ahmershahdev/grantlapse/blob/main/docs/roadmap.md).
 
-The published OCI chart (1.0.0, application v0.1.0) includes the license, changelog, screenshots, and installation
+The published OCI chart (1.0.0, application v1.0.0) includes the license, changelog, screenshots, and installation
 instructions. The [Publish Helm chart workflow](https://github.com/ahmershahdev/grantlapse/actions/workflows/publish-helm.yml)
 verifies the application images, signs the OCI chart and verifies its signature before promoting the version tag.
 See the [chart reference](https://github.com/ahmershahdev/grantlapse/blob/main/charts/grantlapse/README.md)
