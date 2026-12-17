@@ -1,0 +1,70 @@
+# Development and releases
+
+## Technology stack
+
+| Component | Technology |
+| --- | --- |
+| JVM | Java 21, Maven, Quarkus 4, Quarkus Operator SDK |
+| Database | JDBC adapters, PostgreSQL, MySQL, SQL Server, Flyway |
+| Web | Angular 22, TypeScript 6, Node.js 24, OIDC/PKCE |
+| Quality | JUnit, Testcontainers, kind, Playwright, axe-core, SonarCloud |
+| Distribution | Helm, Docker/OCI, GitHub Actions, Sigstore, Cloudflare Workers |
+
+## Build and test locally
+
+Use Java 21, Docker, Node 24.15 or a later Node 24 LTS release, and Maven Wrapper.
+
+```bash
+./mvnw verify
+cd web
+npm ci
+npm run lint
+npm test
+npm run build:dashboard
+npm start
+```
+
+The public guide is served at `http://127.0.0.1:4173`. The Angular workspace is under `/dashboard/`; set
+`OIDC_AUTHORITY`, `OIDC_CLIENT_ID` and `OPERATOR_ORIGIN` at runtime for an authenticated installation. The
+configured HTTPS operator must present a trusted certificate, and `NODE_EXTRA_CA_CERTS` may supply its private
+CA. Run `npm run test:browser` after installing the supported Chromium fixture.
+
+The PostgreSQL and MySQL Testcontainers suites run by default. SQL Server Developer tests require acceptance
+of Microsoft's container license and the environment variable `GRANTLAPSE_SQLSERVER_EULA=Y`. CI checks all of
+the supported engine versions listed in [Security and
+operations](https://github.com/ahmershahdev/grantlapse/wiki/Security-and-operations).
+
+For a disposable kind environment, use the scripts in `scripts/` to verify CRD constraints, authentic
+admission, approval, restart cleanup, early revocation, and Helm installation. The chart test uses built
+operator and dashboard images.
+
+## Public guide deployment
+
+The guide is hosted on Cloudflare Workers at https://grantlapse.ahmershah.dev. From `web/` run `npm ci`, `npm
+run build:worker` and run `npx wrangler@4.175.0 deploy` with an authorized maintainer account (the tested
+Wrangler version). The Worker serves the public guide, dashboard bundle, crawler files and offline fallback.
+
+## Releases and provenance
+
+The publishing workflow on main builds operator and dashboard images for Linux AMD64 and ARM64. It attaches
+SPDX SBOMs and SLSA build provenance, verifies keyless Sigstore signatures, pins image digests in the Helm
+chart, and publishes signed SHA-256 checksums and offline image archives.
+
+For a new release, update the chart version and image tags, merge through a pull request, verify CI, and have
+an administrator create the protected version tag at that main commit. Dispatch the [Publish release
+workflow](https://github.com/ahmershahdev/grantlapse/actions/workflows/publish.yml) from main. The workflow
+checks the tag and refuses an existing release.
+
+## Roadmap and Artifact Hub
+
+[View releases](https://github.com/ahmershahdev/grantlapse/releases) and the [project
+roadmap](https://github.com/ahmershahdev/grantlapse/blob/main/docs/roadmap.md).
+
+The public Helm preview provides a strong basis for listing on [Artifact Hub](https://artifacthub.io/), where
+Kubernetes users discover installable packages. A versioned Helm repository index or OCI chart repository and
+publisher registration are required. The project will retain its preview status until the remaining OLM,
+engine permission documentation, combined three-engine demo and v1.0 items are complete.
+
+Use the [contribution rules](https://github.com/ahmershahdev/grantlapse/blob/main/CONTRIBUTING.md) for pull
+requests. The code is licensed under
+[Apache-2.0](https://github.com/ahmershahdev/grantlapse/blob/main/LICENSE).
