@@ -46,6 +46,9 @@ Wrangler version). The Worker serves the public guide, dashboard bundle, crawler
 
 ## Releases and provenance
 
+Update the README and machine-readable documentation when the release or capabilities change. Run
+`npm run docs:llms` in `web/` to regenerate the repository crawler files.
+
 The publishing workflow on main builds operator and dashboard images for Linux AMD64 and ARM64. It attaches
 SPDX SBOMs and SLSA build provenance, verifies keyless Sigstore signatures, pins image digests in the Helm
 chart, and publishes signed SHA-256 checksums and offline image archives.

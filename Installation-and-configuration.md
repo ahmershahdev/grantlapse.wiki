@@ -12,7 +12,7 @@
 ```bash
 helm upgrade --install grantlapse \
   https://github.com/ahmershahdev/grantlapse/releases/download/v0.1.0/grantlapse-0.1.0.tgz \
-  --namespace grantlapse --create-namespace --wait --timeout 10m
+  --namespace grantlapse --create-namespace --wait --timeout 15m
 ```
 
 Verify the deployments with `kubectl -n grantlapse get deployments,pods`. The published chart pins the signed
