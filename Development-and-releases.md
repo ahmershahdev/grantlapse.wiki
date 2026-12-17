@@ -70,7 +70,9 @@ See the [chart reference](https://github.com/ahmershahdev/grantlapse/blob/main/c
 for the install command and Cosign verification. Chart-only updates increment the chart version and preserve
 the verified application version and image digests.
 
-Artifact Hub publisher registration, OLM, engine permission documentation, the combined three-engine demo,
+The [Artifact Hub package](https://artifacthub.io/packages/helm/grantlapse/grantlapse) is publicly indexed with
+verified publisher status and a Cosign signature. The [Official status request](https://github.com/artifacthub/hub/issues/5003)
+tracks the remaining manual review. OLM, engine permission documentation, the combined three-engine demo,
 and the v1.0 release remain on the roadmap.
 
 Use the [contribution rules](https://github.com/ahmershahdev/grantlapse/blob/main/CONTRIBUTING.md) for pull

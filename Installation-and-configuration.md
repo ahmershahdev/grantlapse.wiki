@@ -9,6 +9,7 @@
 
 ## Install the signed OCI chart
 
+The [Artifact Hub package](https://artifacthub.io/packages/helm/grantlapse/grantlapse) is signed and published by a verified maintainer.
 Chart version 0.1.1 installs the v0.1.0 preview application.
 
 ```bash
