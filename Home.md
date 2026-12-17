@@ -3,7 +3,7 @@
 <p align="center">Temporary database access with a defined end time.</p>
 
 [Website](https://grantlapse.ahmershah.dev) · [Source code](https://github.com/ahmershahdev/grantlapse) ·
-[Helm on Artifact Hub](https://artifacthub.io/packages/helm/grantlapse/grantlapse) ? [OLM on Artifact Hub](https://artifacthub.io/packages/olm/grantlapse-olm/grantlapse) · [v0.1.0 preview](https://github.com/ahmershahdev/grantlapse/releases/tag/v0.1.0)
+[Helm on Artifact Hub](https://artifacthub.io/packages/helm/grantlapse/grantlapse) ? [OLM on Artifact Hub](https://artifacthub.io/packages/olm/grantlapse-olm/grantlapse) · [v1.0.0 stable release](https://github.com/ahmershahdev/grantlapse/releases/tag/v1.0.0)
 
 GrantLapse is a namespaced Kubernetes operator for just-in-time database access. It gives each approved
 request a distinct database login, tracks its state, and automatically removes access when the grant expires
@@ -32,8 +32,8 @@ The authenticated dashboard and audit examples use synthetic test identities and
 
 ## Release status
 
-Version 0.1.0 is a public preview. The three engine adapters, dashboard, OIDC, audit and notifications, Helm
+Version 1.0.0 is a stable public release. The three engine adapters, dashboard, OIDC, audit and notifications, Helm
 packaging, and signed AMD64/ARM64 images are implemented and tested. Real database access requires a
 configured Kubernetes installation, an identity provider, database endpoints and credentials.
 
-[Track the v1.0 roadmap](https://github.com/ahmershahdev/grantlapse/blob/main/docs/roadmap.md).
+[View the project roadmap](https://github.com/ahmershahdev/grantlapse/blob/main/docs/roadmap.md).

@@ -10,16 +10,16 @@
 ## Install the signed OCI chart
 
 The [Artifact Hub package](https://artifacthub.io/packages/helm/grantlapse/grantlapse) is signed and published by a verified maintainer.
-Chart version 0.1.1 installs the v0.1.0 preview application.
+Chart version 1.0.0 installs the stable application.
 
 ```bash
 helm upgrade --install grantlapse oci://ghcr.io/ahmershahdev/charts/grantlapse \
-  --version 0.1.1 \
+  --version 1.0.0 \
   --namespace grantlapse --create-namespace --wait --timeout 15m
 ```
 
 Verify the deployments with `kubectl -n grantlapse get deployments,pods`. The published chart pins the signed
-public image digests. The [release](https://github.com/ahmershahdev/grantlapse/releases/tag/v0.1.0) also
+public image digests. The [release](https://github.com/ahmershahdev/grantlapse/releases/tag/v1.0.0) also
 contains offline image archives and signed checksums. For an air-gapped installation, use the documented image
 overrides and load the appropriate platform archives into the cluster.
 
@@ -29,8 +29,8 @@ signature verification, and the offline installation procedure.
 
 ## Install the OLM operator
 
-The [verified Artifact Hub OLM package](https://artifacthub.io/packages/olm/grantlapse-olm/grantlapse) and [signed OLM bundle](https://github.com/ahmershahdev/grantlapse/blob/main/olm/README.md)
-supports own-namespace installation with the Operator Lifecycle Manager. It uses
+The [signed OLM bundle](https://github.com/ahmershahdev/grantlapse/blob/main/olm/README.md)
+supports own-namespace installation with the Operator Lifecycle Manager. It is listed on [Artifact Hub](https://artifacthub.io/packages/olm/grantlapse-olm/grantlapse) with verified publisher status. It uses
 the same fail-closed admission webhook and scoped permissions as the Helm deployment.
 
 For database setup, follow the [minimum administrator permissions](https://github.com/ahmershahdev/grantlapse/blob/main/docs/database-permissions.md)
