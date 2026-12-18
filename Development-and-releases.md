@@ -72,8 +72,9 @@ the verified application version and image digests.
 
 The [Artifact Hub package](https://artifacthub.io/packages/helm/grantlapse/grantlapse) is publicly indexed with
 verified publisher status and a Cosign signature. The [Official status request](https://github.com/artifacthub/hub/issues/5003)
-tracks the remaining manual review. OLM, engine permission documentation, the combined three-engine demo,
-and the v1.0 release remain on the roadmap.
+tracks the manual review. The [OLM package](https://artifacthub.io/packages/olm/grantlapse-olm/grantlapse) is also
+publicly listed. The combined demo, database permissions documentation and v1.0 release are complete.
+Version 1.0.1 is the final release; there is no active development or security maintenance.
 
 Use the [contribution rules](https://github.com/ahmershahdev/grantlapse/blob/main/CONTRIBUTING.md) for pull
 requests. The code is licensed under

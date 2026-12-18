@@ -46,3 +46,5 @@ configured Kubernetes installation, an identity provider, database endpoints and
 - [Technical article](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start)
 
 Version 1.0.1 is the final release. The project and published packages are retained for reference, with no active maintenance or planned future release.
+
+Source mirrors: [GitLab](https://gitlab.com/ahmershahdev/grantlapse) | [Bitbucket](https://bitbucket.org/ahmershahdev/grantlapse) | [Codeberg](https://codeberg.org/ahmershahdev/grantlapse).
