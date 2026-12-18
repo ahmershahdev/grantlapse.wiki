@@ -37,3 +37,12 @@ packaging, and signed AMD64/ARM64 images are implemented and tested. Real databa
 configured Kubernetes installation, an identity provider, database endpoints and credentials.
 
 [View the project roadmap](https://github.com/ahmershahdev/grantlapse/blob/main/docs/roadmap.md).
+
+## Portfolio and engineering notes
+
+- [Portfolio project page](https://ahmershah.dev/projects/grantlapse)
+- [Narrated walkthrough](https://ahmershah.dev/projects/grantlapse/walkthrough-720.mp4)
+- [Case study](https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access)
+- [Technical article](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start)
+
+Version 1.0.1 is the final release. The project and published packages are retained for reference, with no active maintenance or planned future release.
